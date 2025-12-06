@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Вариант 11</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <script src="script.js"></script>  
+</head>
+<body>
+    <header class="header">
+        <div class="header__inner">
+            <div class="variant">
+                <div class="variant-icon">
+                    <img src="logo-star.png" alt="star.png" width="15" height="15">
+                </div>
+                <div class="variant-name">Вариант 11</div>
+            </div>
+            <div class="header-user">
+                <img src="logo-profile.png" alt="profile.png">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="header-row">
+                <h1 class="title">Ваши задачи</h1>
+                <div class="toolbar">
+                    <div class="dropdown">
+                        <input type="checkbox" id="sortByDate" class="dropdown-toggle">
+                        <label for="sortByDate" class="dropbtn">По умолчанию ⯆</label>
+                        <div class="dropdown-content">
+                            <a href="#">По умолчанию</a>
+                            <a href="#">Истекают раньше</a>
+                            <a href="#">Истекают позже</a>
+                        </div>
+                    </div>
+                    <div class="dropdown">
+                        <input type="checkbox" id="color-toggle" class="dropdown-toggle">
+                        <label for="color-toggle" class="dropbtn">Сортировка по цвету ⯆</label>
+                        <div class="dropdown-content colors">
+                            <input type="checkbox" id="blue" hidden>
+                            <label for="blue" class="color-option blue"></label>
+
+                            <input type="checkbox" id="green" hidden>
+                            <label for="green" class="color-option green"></label>
+
+                            <input type="checkbox" id="red" hidden>
+                            <label for="red" class="color-option red"></label>
+
+                            <input type="checkbox" id="purple" hidden>
+                            <label for="purple" class="color-option purple"></label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tasks">
+                <div class="task blue">
+                    <img src="frame-blue.png" alt="blue.png" height="6" width="48">
+                    <div class="task-title">Название первой задачи</div>
+                    <div class="task-grid">
+                        <div class="info-label">Описание задачи</div>
+                    </div>
+                    <div class="task-grid">
+                        <div class="info-label">Истекает:</div>
+                        <div class="info-value">16 июля 2023 года</div>
+                    </div>
+                    <div class="task-meta">
+                        <div class="info-label">Ответственный:</div>
+                        <div class="info-value">Плешкова Дарья</div>
+                    </div>
+                </div>
+                <div class="task green">
+                    <img src="frame-green.png" alt="green.png" height="6" width="48">
+                    <div class="task-title">Название второй задачи</div>
+                    <div class="task-grid">
+                        <div class="info-label">Описание задачи</div>
+                    </div>
+                    <div class="task-grid">
+                        <div class="info-label">Истекает:</div>
+                        <div class="info-value">19 июля 2023 года</div>
+                    </div>
+                    <div class="task-meta">
+                        <div class="info-label">Ответственный:</div>
+                        <div class="info-value">Плешкова Дарья</div>
+                    </div>
+                </div>
+                <div class="task red">
+                    <img src="frame-red.png" alt="red.png" height="6" width="48">
+                    <div class="task-title">Название третьей задачи</div>
+                    <div class="task-grid">
+                        <div class="info-label">Описание задачи</div>
+                    </div>
+                    <div class="task-grid">
+                        <div class="info-label">Истекает:</div>
+                        <div class="info-value">8 августа 2023 года</div>
+                    </div>
+                    <div class="task-meta">
+                        <div class="info-label">Ответственный:</div>
+                        <div class="info-value">Плешкова Дарья</div>
+                    </div>
+                </div>
+                <div class="task purple">
+                    <img src="frame-purple.png" alt="purple.png" height="6" width="48">
+                    <div class="task-title">Название четвёртой задачи</div>
+                    <div class="task-grid">
+
+                        <div class="info-label">Описание задачи</div>
+                    </div>
+                    <div class="task-grid">
+                        <div class="info-label">Истекает:</div>
+                        <div class="info-value">19 декабря 2023 года</div>
+                    </div>
+                    <div class="task-meta">
+                        <div class="info-label">Ответственный:</div>
+                        <div class="info-value">Плешкова Дарья</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        © Вариант 11. Плешкова Дарья, группа ПИ-23-2
+    </footer>
+</body>
+</html>
